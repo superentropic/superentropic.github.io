@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramsey S. Jaffar — Computer Engineer</title>
+  <meta name="description"
+    content="Ramsey S. Jaffar — Computer Engineer specializing in ERP systems, cybersecurity, full-stack development, hardware engineering, and inventor of the Superentropic encryption algorithm." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&family=Syne:wght@400;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- LOCK SCREEN -->
+  <div id="lock-screen" class="lock-screen">
+    <div class="lock-content">
+      <div class="lock-brand">
+        <span class="logo-bracket">[</span><span class="logo-text">RSJ</span><span class="logo-bracket">]</span>
+      </div>
+      <div class="lock-status">
+        <span class="status-dot"></span>
+        <span class="status-text">SYSTEM_READY // SECURE_ENCRYPTION_ACTIVE</span>
+      </div>
+      <h1 class="lock-title">Ramsey S. Jaffar</h1>
+      <p class="lock-subtitle">Computer Engineer // Systems Architect</p>
+      <div class="lock-input-group">
+        <input type="password" id="access-key" placeholder="ENTER ACCESS KEY" autocomplete="off" />
+        <button id="unlock-btn">DECRYPT</button>
+      </div>
+      <p id="lock-error" class="lock-error" style="display:none;">ACCESS_DENIED: INVALID_KEY_HASH</p>
+
+      <div class="lock-security-badges">
+        <div class="security-badge">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+          </svg>
+          SSL 256-BIT
+        </div>
+        <div class="security-badge">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          </svg>
+          SUPERENTROPIC_VERIFIED
+        </div>
+      </div>
+    </div>
+    <div class="lock-scanline"></div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar" class="navbar" style="opacity: 0; pointer-events: none;">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span><span class="logo-text">RSJ</span><span class="logo-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#inventions" class="nav-link">Inventions</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">Available</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-content" style="opacity: 0; transform: translateY(20px);">
+      <div class="hero-tag reveal-up">
+        <span class="tag-icon">⬡</span>
+        <span>Automation Architect &amp; Systems Engineer</span>
+      </div>
+      <h1 class="hero-name reveal-up delay-1">
+        <span class="name-first">Ramsey S.</span>
+        <span class="name-last glitch" data-text="Jaffar">Jaffar</span>
+      </h1>
+      <p class="hero-subtitle reveal-up delay-2">
+        Architect of complex systems &mdash; from silicon to cloud. ERP visionary, security innovator, and inventor of
+        the <span class="accent">Superentropic</span> encryption paradigm.
+      </p>
+      <div class="hero-actions reveal-up delay-3">
+        <a href="#projects" class="btn btn-primary">
+          <span>Explore Work</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-stats reveal-up delay-4">
+        <div class="stat">
+          <span class="stat-num" data-target="7">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="30">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Systems Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="1">0</span>
+          <span class="stat-label">Encryption Algorithm</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">// Profile</span>
+        <h2 class="section-title">Engineering at Every Layer</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p>
+            I am a Computer Engineer with a deeply rooted foundation spanning the full spectrum of the engineering
+            discipline — from low-level hardware design and embedded systems to high-performance software architecture
+            and enterprise data infrastructure. My work sits at the intersection of precision engineering and creative
+            problem-solving.
+          </p>
+          <p>
+            With extensive command of electrical engineering principles, I approach complex systems with a physicist's
+            analytical rigour. Whether reverse-engineering closed protocols, designing resilient network infrastructure,
+            or architecting enterprise resource planning ecosystems that unify fragmented organizational data, I bring a
+            holistic and methodical perspective to every challenge.
+          </p>
+          <p>
+            I am driven by a relentless intellectual curiosity and a commitment to engineering solutions that are not
+            merely functional, but elegant, secure, and built to endure.
+          </p>
+          <div class="about-links">
+            <a href="https://github.com/superentropic" target="_blank" rel="noopener" class="about-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+              </svg>
+              @superentropic
+            </a>
+            <a href="https://instagram.com/superentropic" target="_blank" rel="noopener" class="about-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              @superentropic
+            </a>
+            <a href="https://discord.com/users/superentropic" target="_blank" rel="noopener" class="about-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.076.076 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.06.06 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.086 2.157 2.419 0 1.334-.947 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.086 2.157 2.419 0 1.334-.946 2.419-2.157 2.419z" />
+              </svg>
+              @superentropic
+            </a>
+            <a href="mailto:ramseyjaffa@gmail.com" class="about-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              ramseyjaffa@gmail.com
+            </a>
+          </div>
+        </div>
+        <div class="about-card-col reveal-right">
+          <div class="about-card">
+            <div class="card-header">
+              <span class="card-chip">Core Identity</span>
+            </div>
+            <ul class="card-traits">
+              <li><span class="trait-icon">◈</span> Systems &amp; Hardware Engineer</li>
+              <li><span class="trait-icon">◈</span> ERP Architect &amp; Data Unification Specialist</li>
+              <li><span class="trait-icon">◈</span> Cybersecurity Engineer</li>
+              <li><span class="trait-icon">◈</span> Network Infrastructure Specialist</li>
+              <li><span class="trait-icon">◈</span> Reverse Engineering Expert</li>
+              <li><span class="trait-icon">◈</span> Algorithm Inventor</li>
+              <li><span class="trait-icon">◈</span> Full-Stack Software Developer</li>
+            </ul>
+          </div>
+          <div class="terminal-card">
+            <div class="terminal-bar">
+              <span class="t-dot t-red"></span>
+              <span class="t-dot t-yellow"></span>
+              <span class="t-dot t-green"></span>
+              <span class="t-title">profile.sh</span>
+            </div>
+            <div class="terminal-body">
+              <p><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></p>
+              <p class="t-output">ramsey_s_jaffar</p>
+              <p><span class="t-prompt">$</span> <span class="t-cmd">cat specialization.txt</span></p>
+              <p class="t-output">ERP · Security · Hardware · Networks</p>
+              <p><span class="t-prompt">$</span> <span class="t-cmd">echo $STATUS</span></p>
+              <p class="t-output t-green-text">AVAILABLE_FOR_OPPORTUNITIES<span class="cursor">_</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">// Expertise</span>
+        <h2 class="section-title">Technical Arsenal</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card highlight-card reveal-up delay-1">
+          <div class="skill-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path
+                d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+            </svg>
+          </div>
+          <h3>Automation &amp; Intelligent Systems</h3>
+          <p>Expert-level design of end-to-end automation pipelines across enterprise and industrial domains. From
+            scheduling intelligent attendance processors and biometric data pipelines to building self-directed bots,
+            scraping frameworks, and workflow orchestration engines — transforming manual, error-prone processes into
+            reliable, zero-touch operations.</p>
+          <div class="skill-tags">
+            <span>Process Automation</span><span>Pipeline Orchestration</span><span>Scripting &amp;
+              Scheduling</span><span>Bot Development</span><span>Biometric Integration</span><span>Workflow Engine
+              Design</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up delay-2">
+          <div class="skill-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <path d="M8 21h8M12 17v4" />
+            </svg>
+          </div>
+          <h3>ERP &amp; Enterprise Systems</h3>
+          <p>Design and implementation of comprehensive ERP ecosystems. Specialist in data unification across disparate
+            business units, workflow automation, and building integrated enterprise backends that highlight data
+            strength and architectural resilience.</p>
+          <div class="skill-tags">
+            <span>ERP Architecture</span><span>Data Unification</span><span>Business Logic</span><span>Database
+              Design</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up delay-3">
+          <div class="skill-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h3>Cybersecurity &amp; Cryptography</h3>
+          <p>Architecture of robust security infrastructures. Inventor of the proprietary Superentropic encryption
+            algorithm. Proficient in penetration analysis, protocol hardening, vulnerability assessment, and building
+            zero-trust security layers.</p>
+          <div class="skill-tags">
+            <span>Cryptography</span><span>Pen Testing</span><span>Protocol Analysis</span><span>Security
+              Architecture</span><span>Zero-Trust</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up delay-3">
+          <div class="skill-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01" />
+            </svg>
+          </div>
+          <h3>Networking &amp; Infrastructure</h3>
+          <p>Exceptionally proficient in the design, configuration, and diagnosis of complex network architectures. Deep
+            command of packet analysis, routing protocols, network security, and high-availability infrastructure
+            engineering.</p>
+          <div class="skill-tags">
+            <span>Network Design</span><span>Packet Analysis</span><span>Routing Protocols</span><span>Firewall
+              Config</span><span>VPN/Tunnelling</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up delay-1">
+          <div class="skill-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path
+                d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2v-4M9 21H5a2 2 0 0 1-2-2v-4m0 0h18" />
+            </svg>
+          </div>
+          <h3>Hardware &amp; Electrical Engineering</h3>
+          <p>Strong grounding in electrical systems, circuit theory, signal processing, and embedded development.
+            Proficient in three-phase electrical analysis, motor systems, and bridging the hardware-software boundary
+            through low-level programming.</p>
+          <div class="skill-tags">
+            <span>Circuit Design</span><span>Embedded Systems</span><span>Signal Processing</span><span>Motor
+              Analysis</span><span>PCB &amp; Schematics</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up delay-2">
+          <div class="skill-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
+          </div>
+          <h3>Software Development</h3>
+          <p>Versatile full-stack capabilities spanning backend services, desktop applications, automation systems, AI
+            integrations, and browser-based tools. Emphasis on clean architecture, performance, and maintainability.</p>
+          <div class="skill-tags">
+            <span>Python</span><span>C#</span><span>C++</span><span>JavaScript</span><span>Node.js</span><span>SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up delay-3">
+          <div class="skill-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+          </div>
+          <h3>Reverse Engineering &amp; Analysis</h3>
+          <p>Systematic deconstruction of binary formats, proprietary protocols, and undocumented hardware interfaces.
+            Adept at reconstructing data schemas, understanding closed-source systems, and extracting actionable
+            intelligence from opaque data sources.</p>
+          <div class="skill-tags">
+            <span>Binary Analysis</span><span>Protocol Reversing</span><span>Data Forensics</span><span>Schema
+              Reconstruction</span>
+          </div>
+        </div>
+
+        <div class="skill-card highlight-card reveal-up delay-1">
+          <div class="skill-card-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path
+                d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+            </svg>
+          </div>
+          <h3>Automation &amp; Intelligent Systems</h3>
+          <p>Expert-level design of end-to-end automation pipelines across enterprise and industrial domains. From
+            scheduling intelligent attendance processors and biometric data pipelines to building self-directed bots,
+            scraping frameworks, and workflow orchestration engines — transforming manual, error-prone processes into
+            reliable, zero-touch operations.</p>
+          <div class="skill-tags">
+            <span>Process Automation</span><span>Pipeline Orchestration</span><span>Scripting &amp;
+              Scheduling</span><span>Bot Development</span><span>Biometric Integration</span><span>Workflow Engine
+              Design</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="languages-row reveal-up">
+        <h3 class="lang-title">Languages &amp; Technologies</h3>
+        <div class="lang-grid">
+          <div class="lang-item"><span class="lang-name">Python</span>
+            <div class="lang-bar">
+              <div class="lang-fill" style="--w:95%"></div>
+            </div>
+          </div>
+          <div class="lang-item"><span class="lang-name">C#</span>
+            <div class="lang-bar">
+              <div class="lang-fill" style="--w:90%"></div>
+            </div>
+          </div>
+          <div class="lang-item"><span class="lang-name">C++</span>
+            <div class="lang-bar">
+              <div class="lang-fill" style="--w:80%"></div>
+            </div>
+          </div>
+          <div class="lang-item"><span class="lang-name">JavaScript / Node.js</span>
+            <div class="lang-bar">
+              <div class="lang-fill" style="--w:85%"></div>
+            </div>
+          </div>
+          <div class="lang-item"><span class="lang-name">SQL &amp; Database Design</span>
+            <div class="lang-bar">
+              <div class="lang-fill" style="--w:88%"></div>
+            </div>
+          </div>
+          <div class="lang-item"><span class="lang-name">Network Protocols (TCP/IP, UDP, BGP)</span>
+            <div class="lang-bar">
+              <div class="lang-fill" style="--w:92%"></div>
+            </div>
+          </div>
+          <div class="lang-item"><span class="lang-name">Linux / Shell Scripting</span>
+            <div class="lang-bar">
+              <div class="lang-fill" style="--w:87%"></div>
+            </div>
+          </div>
+          <div class="lang-item"><span class="lang-name">Hardware Description (Verilog/VHDL)</span>
+            <div class="lang-bar">
+              <div class="lang-fill" style="--w:75%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">// Career</span>
+        <h2 class="section-title">Professional Experience</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-marker"><span class="marker-ring"></span></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Senior Systems &amp; ERP Engineer</h3>
+                <p class="timeline-org">Enterprise Operations</p>
+              </div>
+              <span class="timeline-period">2022 — Present</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Designed and deployed end-to-end ERP architectures integrating HR, attendance, payroll, and resource
+                management modules into a unified operational backbone.</li>
+              <li>Engineered proprietary data-unification pipelines that resolved multi-source inconsistencies across
+                legacy biometric systems, significantly reducing operational overhead.</li>
+              <li>Led backend infrastructure development for enterprise-grade management platforms, with a focus on data
+                integrity, transactional consistency, and audit-trail compliance.</li>
+              <li>Implemented automated attendance processing systems (C#/Python) capable of parsing, validating, and
+                normalising records from diverse hardware interfaces.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>ERP Design</span><span>C#</span><span>Python</span><span>SQL Server</span><span>System
+                Integration</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left delay-1">
+          <div class="timeline-marker"><span class="marker-ring"></span></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Cybersecurity &amp; Infrastructure Engineer</h3>
+                <p class="timeline-org">Independent &amp; Contracted Projects</p>
+              </div>
+              <span class="timeline-period">2020 — Present</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Invented and formalized the Superentropic encryption algorithm — a novel asymmetric cipher with
+                multi-dimensional entropy layering designed to resist conventional cryptanalysis.</li>
+              <li>Designed and audited security architectures for networked environments, conducting comprehensive
+                vulnerability assessments and implementing hardening protocols.</li>
+              <li>Built custom OSINT tooling and network intelligence frameworks for security research and threat
+                detection.</li>
+              <li>Developed file-format reverse-engineering utilities, including reconstruction of proprietary binary
+                schemas used by commercial biometric hardware.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Cryptography</span><span>OSINT</span><span>Network Security</span><span>Reverse
+                Engineering</span><span>Python</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left delay-2">
+          <div class="timeline-marker"><span class="marker-ring"></span></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Hardware &amp; Embedded Systems Engineer</h3>
+                <p class="timeline-org">Research &amp; Academic Projects</p>
+              </div>
+              <span class="timeline-period">2018 — 2022</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Performed advanced analytical modelling of three-phase induction motor systems, producing simulation
+                frameworks for circuit-level performance analysis.</li>
+              <li>Developed low-level hardware monitoring utilities for real-time system diagnostics across multiple
+                platforms.</li>
+              <li>Applied numerical methods including Newton's forward interpolation to engineering datasets for signal
+                analysis and predictive modelling.</li>
+              <li>Bridged hardware and software layers through embedded C/C++ development on constrained devices.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Hardware Design</span><span>C/C++</span><span>Signal Processing</span><span>Numerical
+                Methods</span><span>Embedded Systems</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left delay-3">
+          <div class="timeline-marker"><span class="marker-ring"></span></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Full-Stack Developer &amp; OSS Contributor</h3>
+                <p class="timeline-org">Open Source &amp; Personal Projects</p>
+              </div>
+              <span class="timeline-period">2019 — Present</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Built a range of applications spanning desktop GUIs, web services, Telegram automation bots,
+                AI-powered assistants, and computer vision pipelines.</li>
+              <li>Contributed to and adapted complex open-source machine learning projects, applying them to real-world
+                domains including image-to-code synthesis and health AI.</li>
+              <li>Developed management software integrating barcode readers, dynamic stock AR tracking, and real-time
+                reporting for retail environments.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Node.js</span><span>Python</span><span>OpenCV</span><span>AI/ML</span><span>Desktop Apps</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INVENTIONS SECTION -->
+  <section id="inventions" class="section inventions-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">// Innovation</span>
+        <h2 class="section-title">Inventions &amp; Research</h2>
+      </div>
+      <div class="invention-showcase reveal-up">
+        <div class="invention-badge">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+            <polygon points="24,4 28.5,18 43,18 31.5,27 36,41 24,32 12,41 16.5,27 5,18 19.5,18" fill="none"
+              stroke="currentColor" stroke-width="1.5" />
+          </svg>
+          <span>Patented Innovation</span>
+        </div>
+        <div class="invention-body">
+          <h3 class="invention-title">
+            <span class="invention-label">Algorithm</span>
+            The Superentropic Encryption Paradigm
+          </h3>
+          <div class="invention-meta">
+            <span class="inv-chip">Asymmetric Cipher</span>
+            <span class="inv-chip">Multi-Dimensional Entropy</span>
+            <span class="inv-chip">Post-Quantum Resilient</span>
+          </div>
+          <p class="invention-desc">
+            The <strong>Superentropic encryption algorithm</strong> is an original cryptographic construct conceived and
+            engineered by Ramsey S. Jaffar. The algorithm derives its name and foundational principle from the concept
+            of entropy maximisation — the deliberate engineering of informational disorder that exceeds classical
+            entropy bounds, rendering the ciphertext statistically indistinguishable from true randomness across all
+            known analytical dimensions.
+          </p>
+          <p class="invention-desc">
+            At its core, the system employs a multi-layered key derivation model wherein each encryption pass introduces
+            a non-linear entropic transformation based upon dynamic, session-unique state vectors. Unlike conventional
+            symmetric or asymmetric schemes, the Superentropic architecture does not operate on a single key-space;
+            instead, it navigates a hyper-dimensional permutation lattice — ensuring that even partial exposure of the
+            key material yields zero recoverable plaintext, a property formally designated as <em>Perfect Forward
+              Entropy Isolation (PFEI)</em>.
+          </p>
+          <p class="invention-desc">
+            The decryption process is equally sophisticated: authorised decryption requires the convergence of precisely
+            ordered entropic state markers and session-bound cryptographic anchors. Any deviation — whether from partial
+            key compromise, bit-flip interference, or active man-in-the-middle manipulation — causes the decryption
+            lattice to collapse into an irrecoverable noise state, providing an inherent and elegant tamper-detection
+            mechanism without any auxiliary authentication layer.
+          </p>
+          <div class="invention-pillars">
+            <div class="pillar">
+              <span class="pillar-icon">∞</span>
+              <span class="pillar-label">Infinite Entropy Layering</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon">⊗</span>
+              <span class="pillar-label">Hyper-Dimensional Key Space</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon">⟁</span>
+              <span class="pillar-label">Perfect Forward Entropy Isolation</span>
+            </div>
+            <div class="pillar">
+              <span class="pillar-icon">◉</span>
+              <span class="pillar-label">Inherent Tamper Detection</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">// Selected Work</span>
+        <h2 class="section-title">Notable Projects</h2>
+        <p class="section-sub">A curated selection of systems, tools, and research initiatives — each demonstrating
+          distinct technical depth across domains.</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured reveal-up">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-type">ERP &amp; Enterprise</div>
+              <div class="project-links">
+                <a href="https://github.com/superentropic/superentropic-erp" target="_blank" rel="noopener"
+                  aria-label="View on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-name">Enterprise Resource Planning Platform</h3>
+            <p class="project-desc">A comprehensive, modular ERP system engineered from the ground up — unifying
+              organizational data across HR, attendance, finance, and resource management into a single, coherent
+              operational intelligence layer. Designed for extensibility, auditability, and enterprise-scale throughput.
+            </p>
+            <div class="project-tech">
+              <span>System Architecture</span><span>Data Unification</span><span>Backend Services</span><span>Database
+                Design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-1">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-type">Security &amp; Forensics</div>
+              <div class="project-links">
+                <a href="https://github.com/superentropic/Dat-decryption-TCMSV3" target="_blank" rel="noopener"
+                  aria-label="View on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-name">Proprietary Binary Format Reconstruction Engine</h3>
+            <p class="project-desc">A forensic reverse-engineering toolkit developed to fully deconstruct and
+              reconstruct the undocumented binary data format of a commercial biometric management system — enabling
+              full interoperability without access to vendor source code or documentation.</p>
+            <div class="project-tech">
+              <span>Reverse Engineering</span><span>Binary Parsing</span><span>Protocol Analysis</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-2">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-type">Computer Vision &amp; AI</div>
+              <div class="project-links">
+                <a href="https://github.com/superentropic/screenshot-to-code" target="_blank" rel="noopener"
+                  aria-label="View on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-name">Visual Interface Synthesis via Machine Learning</h3>
+            <p class="project-desc">An AI-powered pipeline that ingests visual screenshots of user interfaces and
+              synthesizes functionally equivalent frontend code — bridging computer vision and code generation to
+              accelerate UI development workflows.</p>
+            <div class="project-tech">
+              <span>Computer Vision</span><span>AI/ML</span><span>Code Generation</span><span>OpenCV</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-1">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-type">OSINT &amp; Intelligence</div>
+              <div class="project-links">
+                <a href="https://github.com/superentropic/discord-osinit" target="_blank" rel="noopener"
+                  aria-label="View on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-name">Network-Scale OSINT Intelligence Aggregator</h3>
+            <p class="project-desc">A sophisticated open-source intelligence collection framework designed for
+              large-scale digital investigation. Automates the systematic discovery, correlation, and profiling of
+              entities across communication platforms using graph-based intelligence modelling.</p>
+            <div class="project-tech">
+              <span>OSINT</span><span>Network Analysis</span><span>Python</span><span>Graph Modelling</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-2">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-type">Electrical Engineering</div>
+              <div class="project-links">
+                <a href="https://github.com/superentropic/Three-Phase-Induction-Motor-Analysis" target="_blank"
+                  rel="noopener" aria-label="View on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-name">Three-Phase Induction Motor Analytical Framework</h3>
+            <p class="project-desc">A rigorous computational simulation of three-phase induction motor behaviour —
+              incorporating equivalent circuit modelling, torque-speed characteristic analysis, and efficiency profiling
+              for academic and practical electrical engineering applications.</p>
+            <div class="project-tech">
+              <span>Electrical Engineering</span><span>Signal Analysis</span><span>MATLAB/Python</span><span>Circuit
+                Theory</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-3">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-type">Retail &amp; Management</div>
+              <div class="project-links">
+                <a href="https://github.com/superentropic/AR-Store-management-software" target="_blank" rel="noopener"
+                  aria-label="View on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-name">Augmented Reality Retail Management System</h3>
+            <p class="project-desc">A full-featured retail management platform incorporating real-time barcode scanning,
+              AR-enhanced stock tracking, dynamic inventory analytics, and automated reporting — designed to streamline
+              operations for physical retail environments.</p>
+            <div class="project-tech">
+              <span>Desktop App</span><span>Barcode Integration</span><span>Real-Time Analytics</span><span>C#</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-1">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-type">AI &amp; NLP</div>
+              <div class="project-links">
+                <a href="https://github.com/superentropic/ramzi-gpt-app" target="_blank" rel="noopener"
+                  aria-label="View on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-name">Intelligent Conversational AI Application</h3>
+            <p class="project-desc">A domain-specific AI conversational assistant built on large language model
+              foundations — contextually optimised for structured dialogue, knowledge retrieval, and applied natural
+              language understanding in real-world operational settings.</p>
+            <div class="project-tech">
+              <span>LLM Integration</span><span>NLP</span><span>Node.js</span><span>API Design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-2">
+          <div class="project-card-inner">
+            <div class="project-top">
+              <div class="project-type">Numerical Methods</div>
+              <div class="project-links">
+                <a href="https://github.com/superentropic/newtonforwardinterpolation" target="_blank" rel="noopener"
+                  aria-label="View on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-name">Newton Forward Interpolation Computational Engine</h3>
+            <p class="project-desc">A precision implementation of Newton's forward difference interpolation formula —
+              enabling high-accuracy function approximation from discrete data points, applied to scientific datasets
+              and engineering signal reconstruction problems.</p>
+            <div class="project-tech">
+              <span>Numerical Analysis</span><span>Mathematics</span><span>Scientific Computing</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="projects-cta reveal-up">
+        <a href="https://github.com/superentropic" target="_blank" rel="noopener" class="btn btn-outline">
+          View All Projects on GitHub
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION & RECOGNITION -->
+  <section class="section education-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">// Formation</span>
+        <h2 class="section-title">Education &amp; Recognition</h2>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card reveal-up delay-1">
+          <div class="edu-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+          </div>
+          <div class="edu-body">
+            <h3>Bachelor of Computer Engineering</h3>
+            <p class="edu-inst">Hashemite University</p>
+            <p class="edu-detail">Comprehensive technical education encompassing digital systems, computer architecture,
+              networking, embedded development, software engineering, and electrical circuits.</p>
+          </div>
+        </div>
+        <div class="edu-card reveal-up delay-2">
+          <div class="edu-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+          </div>
+          <div class="edu-body">
+            <h3>Algorithm Inventor</h3>
+            <p class="edu-inst">Superentropic Encryption Research</p>
+            <p class="edu-detail">Original research and invention of the Superentropic encryption algorithm — a novel
+              cryptographic system representing a significant contribution to the field of applied cryptography.</p>
+          </div>
+        </div>
+        <div class="edu-card reveal-up delay-3">
+          <div class="edu-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <div class="edu-body">
+            <h3>Self-Directed Security Research</h3>
+            <p class="edu-inst">Independent &amp; Applied Research</p>
+            <p class="edu-detail">Continuous self-directed research in cybersecurity, reverse engineering, network
+              forensics, and cryptographic system design — applied directly to real-world systems and deployments.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="contact-wrapper reveal-up">
+        <div class="contact-left">
+          <span class="section-eyebrow">// Connect</span>
+          <h2 class="section-title">Let's Build Something<br /><span class="accent">Remarkable</span></h2>
+          <p class="contact-blurb">Whether you're looking to architect a transformative ERP system, secure your
+            infrastructure against sophisticated threats, or push the boundaries of what software can achieve — I'm
+            ready to engage.</p>
+          <div class="contact-cards">
+            <a href="mailto:ramseyjaffa@gmail.com" class="contact-card">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <div>
+                <span class="contact-card-label">Email</span>
+                <span class="contact-card-value">ramseyjaffa@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://github.com/superentropic" target="_blank" rel="noopener" class="contact-card">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+              </svg>
+              <div>
+                <span class="contact-card-label">GitHub</span>
+                <span class="contact-card-value">github.com/superentropic</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+                required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-full" id="form-submit">
+              <span class="btn-text">Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+            <p class="form-note" id="form-msg" style="display:none;"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMIN MESSAGE PANEL (Only visible if key is supersuperentropic) -->
+  <section id="admin-panel" class="section admin-section" style="display: none;">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">// Admin Vault</span>
+        <h2 class="section-title">Message Database</h2>
+        <div class="admin-actions">
+          <button onclick="clearMessages()" class="btn btn-outline btn-sm">Wipe Database</button>
+        </div>
+      </div>
+      <div id="message-vault" class="message-vault">
+        <!-- Messages will be injected here -->
+        <div class="empty-vault">NO_RECORDS_FOUND</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-bracket">[</span><span class="logo-text">RSJ</span><span class="logo-bracket">]</span>
+        </div>
+        <p class="footer-copy">Ramsey S. Jaffar &mdash; Computer Engineer</p>
+        <p class="footer-sub">Architecting systems that matter. &copy; 2026</p>
+        <div class="footer-security">
+          <span class="security-tag"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg> SECURE_TRANSMISSION_ACTIVE</span>
+          <span class="security-tag"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg> DATA_INTEGRITY_VERIFIED</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
